@@ -19,7 +19,7 @@ sfRenderWindow_drawRectangleShape(window, rect, &states);
 
 You can specify `NULL` to the `shader` member if you need to do something different than applying shaders and default shader behavior will remain unchanged.
 
-There is a default vertex and fragment shaders you can pass and play around with changing them. 
+There is a default vertex and fragment shaders you can pass and play around with by changing them. 
 
 ## Shader for sfRectangleShape 
 
