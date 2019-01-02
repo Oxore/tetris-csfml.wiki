@@ -4,7 +4,7 @@ When using shaders in with CSFML library there is something special.
 
 Lets start with shader that implements default behavior, like if no shaders were passed.
 
-First you need to create an instance of `sfRenderSates` type and set it to some default state[<sup>[1]<sup>](https://en.sfml-dev.org/forums/index.php?topic=9767.0). This `states` instance can be passed to some `draw` method alongside with an object to draw and it will be actually applied to the object, but with no effect, like if you have passed `NULL`.
+First you need to create an instance of `sfRenderStates` type and set it to some default state[<sup>[1]<sup>](https://en.sfml-dev.org/forums/index.php?topic=9767.0). This `states` instance can be passed to some `draw` method alongside with an object to draw and it will be actually applied to the object, but with no effect, like if you have passed `NULL`.
 
 ```c
 sfRenderStates states;
